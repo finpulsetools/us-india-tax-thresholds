@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/finpulsetools/us-india-tax-thresholds",
+  "source": "https://www.finpulsetools.com/",
+  "last_verified": "2026-12-30",
+  "us_2027": {
+    "k401_base_limit_usd": 25500,
+    "k401_catchup_50_plus_usd": 8500,
+    "k401_super_catchup_60_63_usd": 11750,
+    "k401_roth_catchup_fica_threshold_usd": 155000,
+    "social_security_wage_base_usd": 192300,
+    "irs_mileage_business_cents": 76.5,
+    "irs_mileage_medical_moving_cents": 22.5,
+    "irs_mileage_charity_cents": 14.0,
+    "medicare_part_b_standard_monthly_usd": 209.40,
+    "medicare_part_b_deductible_usd": 292,
+    "irmaa_tier1_single_magi_usd": 112000,
+    "irmaa_tier1_mfj_magi_usd": 224000,
+    "irs_q1_underpayment_rate_pct": 8.0
+  },
+  "india_fy2026_27": {
+    "new_regime_std_deduction_inr": 75000,
+    "section_87a_taxable_limit_inr": 1200000,
+    "section_87a_salaried_gross_limit_inr": 1275000,
+    "section_44ada_enhanced_limit_inr": 7500000,
+    "cbdt_cii_fy2026_27": 384,
+    "epf_rule_9d_tax_free_cap_inr": 250000
+  }
+}
