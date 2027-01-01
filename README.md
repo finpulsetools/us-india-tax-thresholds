@@ -33,3 +33,9 @@ See [`rates.json`](./rates.json) for a lightweight, structured JSON snapshot of 
 All interactive calculators run 100% client-side in your browser with zero login or data storage at **[www.finpulsetools.com](https://www.finpulsetools.com/)**.
 
 *Disclaimer: Public reference data compiled from official IRS, SSA, CMS, CBDT, and EPFO announcements for educational and informational purposes only.*
+
+## Automated Verification Tests (2026–2027)
+All US IRS (Schedule 1-A, W-2 Box 12 Code TT, 2027 401(k), 2027 Mileage, 2027 SSA) and India FY 2026–27 (New Regime Section 87A, Section 44ADA) worked examples can be verified locally with zero dependencies:
+```bash
+python3 verify_tax_thresholds.py
+
