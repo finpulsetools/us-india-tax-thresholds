@@ -1,3 +1,5 @@
+[[https://github.com/finpulsetools/us-india-tax-thresholds/actions/workflows/verify-formulas.yml/badge.svg]](https://github.com/finpulsetools/us-india-tax-thresholds/actions/workflows/verify-formulas.yml)
+
 # US & India Tax Thresholds, Brackets & Limits (2026–2027)
 
 An evergreen, verified public reference of official **United States (IRS, SSA, CMS)** and **India (CBDT, EPFO)** personal finance, tax, and retirement thresholds—maintained by [FinPulse Tools](https://www.finpulsetools.com/).
