@@ -1,4 +1,4 @@
-[[https://github.com/finpulsetools/us-india-tax-thresholds/actions/workflows/verify-formulas.yml/badge.svg]](https://github.com/finpulsetools/us-india-tax-thresholds/actions/workflows/verify-formulas.yml)
+<a href="https://github.com/finpulsetools/us-india-tax-thresholds/actions/workflows/verify-formulas.yml"><img src="https://github.com/finpulsetools/us-india-tax-thresholds/actions/workflows/verify-formulas.yml/badge.svg" alt="Verify Statutory Tax Formulas"></a>
 
 # US & India Tax Thresholds, Brackets & Limits (2026–2027)
 
